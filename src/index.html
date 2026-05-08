@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Codex Breakout Lab</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="game-header" aria-label="Game status">
+        <div>
+          <p class="eyebrow">SDS Consulting Team</p>
+          <h1>Codex Breakout Lab</h1>
+        </div>
+        <div class="hud">
+          <span class="hud-item">Score <strong id="score">0</strong></span>
+          <span class="hud-item" id="status">Ready</span>
+          <button id="restart-button" type="button">Start</button>
+        </div>
+      </header>
+
+      <canvas
+        id="game-canvas"
+        width="720"
+        height="480"
+        aria-label="Codex Breakout Lab game canvas"
+      ></canvas>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
